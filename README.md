@@ -1,6 +1,6 @@
 # Retrieval of Thought for Vision-Language Models
 
-**Reusing a thinking VLM's own reasoning: first on maths and physics images, now on medical images**
+**Reusing a thinking VLM's own reasoning on medical images**
 
 Imaan Mufti
 
