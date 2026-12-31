@@ -29,49 +29,42 @@ which is implemented here and adapted to images.
 
 Full results, tables and analysis: [`docs/Thesis_I_Proposal_Imaan_Mufti.pdf`](docs/Thesis_I_Proposal_Imaan_Mufti.pdf).
 
-## Medical images (Thesis II exploration, Dec 2026)
+## Medical images (Thesis II, from Dec 2026)
 
-The idea was moved to radiology, where many questions are asked about the same scans. Model: Qwen3-VL-4B-Thinking on
-Kaggle T4. Details, cells and run files: [`medical/README.md`](medical/README.md).
+The idea moved to radiology cases (MedThinkVQA). Model: Qwen3-VL-4B-Thinking. Every experiment has its own folder with
+the code, a README and its results: see [`bin/medical/README.md`](bin/medical/README.md).
 
 | Finding | Evidence |
 |---|---|
-| Simple medical VQA leaves nothing to save | VQA-RAD: 100–700 thinking tokens per question |
-| Reuse needs visible evidence | Pancreas case: 0/3 in every condition, even with the expert's findings as memory |
-| Own memory fixes a model that is always wrong | Kidney case: no memory 0/6 → own thinking 4/6, expert findings 4/6, RoT graph (Walk F, automatic) 4/6 |
-| Complete memory is cheap, partial memory is not | Right answers with expert findings used as few as 424 tokens; the incomplete graph memory raised the median to 3,057 |
-| Where the thinking goes | Loops/re-checking ~21%, textbook rules ~17%, left/right orientation <1% (15 traces, 6 patients) |
+| Simple medical VQA leaves nothing to save | VQA-RAD: 100–700 thinking tokens per question (01) |
+| Reuse needs visible evidence | Pancreas case: 0/3 in every condition, even with the expert's findings as memory (06) |
+| Own memory fixes a model that is always wrong on the same image | Kidney case: 0/6 → 4/6 with own thinking, expert findings or the RoT graph (07) |
+| Where the thinking goes | Reading the image 29%, loops 21%, textbook rules 17%, left/right <1% (08) |
+| A reusable procedure does not transfer | 11 patients: 1/14 wrong answers fixed, longer thinking (09) |
+| Same-disease own thinking transfers to new patients | 4 brain-MRI patients: 5/12 → 8/12, also with the disease name hidden; placebo 2/12, other disease 1/12; one case 3× fewer tokens (12, upper bound) |
 
-**Current direction:** memory for the same image is effectively a multi-turn conversation, so the goal is now memory
-that transfers to a **new patient in a new session**, built from steps the model redoes from scratch every time
-(textbook rules, loops).
+**Current goal:** memory that transfers to a **new patient in a new session** and cuts thinking tokens at the same
+accuracy, built from the model's own correct thinking. Run settings: [`SETTINGS.md`](SETTINGS.md).
 
 ## Repository layout
 
 ```
-src/        core methods (importable)
-  rot.py        Retrieval-of-Thought: templates, thought graph, traversal, the paper's prompts, grounding check
-  scoring.py    strict answer parsing used for every reported number
-lib/        shared utilities
-  vlm.py        model loading and gen_img(): one seeded run, optional <think> prefill, token counting
-  data.py       loading MMMU items as (image, prompt, gold)
-bin/        experiment scripts, numbered in the order they were run (each one is a resumable Colab cell)
-  00_setup.py                    run first: Drive, model, shared names
-  01–07                          single-image study: question family, overlap, raw-trace reuse, smaller models
-  08–13                          memory formats: findings, bridge, diagnostics, graph-ordered and because-edge graphs
-  14                             multi-image study (7 MMMU Physics images)
-  15–17                          Retrieval-of-Thought baseline, de-duplication check, all-traces ablation
-  18                             strict re-scoring audit of every saved run
-  19–21                          viewers: example images, trace viewer, inserted-text viewer
-  archive/                       earlier exploratory runs (four-wire and gas images, superseded versions)
-docs/       thesis document (PDF) and its LaTeX source; EXPERIMENTS.md maps scripts to results
-tests/      unit tests for the RoT implementation (CPU, no model needed)
-results/    run logs (JSONL) copied from Drive
-notebooks/  Colab notebook that runs the scripts
-medical/    medical-image experiments (Dec 2026): Kaggle cells, run files, analysis; see medical/README.md
-  cells/        med1–med19d, in the order they were run
-  results/      kidney, pancreas and screening runs (JSONL) + summary CSVs
-  analysis/     token_share.py: where the thinking goes, by sentence type
+src/            core methods (importable)
+  rot.py          Retrieval-of-Thought: templates, thought graph, traversal, the paper's prompts, grounding check
+  scoring.py      strict answer parsing used for every reported number
+lib/            shared utilities
+  vlm.py          model loading and gen_img(): one seeded run, optional <think> prefill, token counting
+  data.py         loading MMMU items as (image, prompt, gold)
+bin/            experiment code
+  00_setup.py … 21_show_inserted_text.py   Thesis I (physics images), numbered in the order they were run
+  archive/        earlier Thesis I exploration, not used for any reported number
+  medical/        Thesis II (radiology): one folder per experiment, 01_vqarad_screen … 12_same_disease_memory_pilot,
+                  each with its Colab/Kaggle cells and a README (question, method, result, files)
+results/        run logs (JSONL/CSV); results/medical/ mirrors the folders of bin/medical/
+docs/           Thesis I document (PDF) and its LaTeX source; EXPERIMENTS.md maps scripts to results
+tests/          unit tests for the RoT implementation (CPU, no model needed)
+notebooks/      Colab notebook that runs the Thesis I scripts
+SETTINGS.md     model, sampling, image and parsing settings for every experiment
 ```
 
 ## How to run
@@ -79,7 +72,7 @@ medical/    medical-image experiments (Dec 2026): Kaggle cells, run files, analy
 Requirements: a GPU with at least 24 GB of memory for the 8B model (experiments used an NVIDIA A100 in Google Colab).
 
 ```bash
-git clone https://github.com/msds25050rotvlm-wq/rot-vlm.git
+git clone https://github.com/imaan-mufti/rot-vlm.git
 cd rot-vlm
 pip install -r requirements.txt
 python tests/test_rot.py          # 16/16 checks, CPU only
@@ -101,15 +94,18 @@ disconnect skips finished runs. Seeds are fixed (`torch.manual_seed`); the gener
 
 - **Thesis I (Dec 2026):** proof of concept complete: single-image study, five memory formats, two placements,
   generalisation to seven images, RoT baseline with tests, scoring audit.
-- **Medical exploration (Dec 2026):** screening of VQA-RAD, Step-CoT and MedThinkVQA; warm-up and memory tests on
-  two patients (pancreas, kidney); RoT graph with Walk F; analysis of where the thinking goes.
-- **Next:** literature review; screen 20–30 more MedThinkVQA patients; memory that transfers across patients (one step
-  vs multi-step, prompt vs `<think>`); a second model family and full statistical evaluation.
+- **Medical (Dec 2026):** dataset screening (VQA-RAD, Step-CoT, MedThinkVQA, MedXpertQA); same-image memory on two
+  patients; analysis of where the thinking goes; cross-patient procedure test; brain-MRI screen; same-disease memory
+  pilot.
+- **Next:** retrieval without the answer key (memory for each answer option); cases where thinking actually helps
+  (thinking on vs off); more patients on MedThinkVQA-FullView; settings shared with the collaborator's experiments;
+  verbatim selected sentences vs model-written notes; literature review.
 
 ## Data
 
 Medical cases are from MedThinkVQA (`bio-nlp-umass/MedThinkVQA`, Eurorad teaching cases), CC BY-NC-SA 4.0,
-research and education only. No images are stored in this repository.
+research and education only. No images are stored in this repository. In December 2026 the dataset was revised
+(MedThinkVQA-FullView; pre-July-2015 Eurorad cases withdrawn); the experiments so far used the first release.
 
 ## Citation of the baseline
 

@@ -1,0 +1,109 @@
+{
+ "19318": {
+  "family": "wernicke",
+  "sources": [
+   "11799",
+   "12309",
+   "16152",
+   "4664",
+   "8656"
+  ],
+  "picked": [
+   [
+    "Thiamine deficiency can cause Wernicke’s encephalopathy, which is a condition characterized by confusion, ataxia, ophthalmoplegia, and sometimes coma.",
+    "11799"
+   ],
+   [
+    "Hyperemesis leads to thiamine deficiency, which causes Wernicke's encephalopathy, which can present with confusion, and the MRI may show thalamic lesions (the thalami are usually affected in Wernicke's).",
+    "11799"
+   ],
+   [
+    "Wernicke's encephalopathy is a classic thiamine deficiency condition, often related to alcoholism, but it can also be due to other causes like malnutrition.",
+    "12309"
+   ],
+   [
+    "Wernicke's often involves the thalamus, midbrain, and cerebellum.",
+    "12309"
+   ],
+   [
+    "The thalamus and basal ganglia would be hyperintense in Wernicke's.",
+    "16152"
+   ]
+  ],
+  "same": "Thiamine deficiency can cause Wernicke’s encephalopathy, which is a condition characterized by confusion, ataxia, ophthalmoplegia, and sometimes coma. Hyperemesis leads to thiamine deficiency, which causes Wernicke's encephalopathy, which can present with confusion, and the MRI may show thalamic lesions (the thalami are usually affected in Wernicke's). Wernicke's encephalopathy is a classic thiamine deficiency condition, often related to alcoholism, but it can also be due to other causes like malnutrition. Wernicke's often involves the thalamus, midbrain, and cerebellum. The thalamus and basal ganglia would be hyperintense in Wernicke's.",
+  "masked": "Thiamine deficiency can cause this condition, which is a condition characterized by confusion, ataxia, ophthalmoplegia, and sometimes coma. Hyperemesis leads to thiamine deficiency, which causes this condition, which can present with confusion, and the MRI may show thalamic lesions (the thalami are usually affected in this condition). This condition is a classic thiamine deficiency condition, often related to alcoholism, but it can also be due to other causes like malnutrition. This condition often involves the thalamus, midbrain, and cerebellum. The thalamus and basal ganglia would be hyperintense in this condition.",
+  "placebo": "The railway station opened in 1862 and was rebuilt in brick after a fire. Trains to the coast leave from platform three every hour. The waiting room has wooden benches, a clock above the door and a small tea stall. Timetables are printed on yellow boards near the ticket office. During winter the early trains are often delayed by fog. The footbridge was repainted green last year. Porters used to carry luggage on iron trolleys along the platform. The railway station opened in 1862 and was rebuilt.",
+  "other_family": "The classic features are \"watershed\" changes in the posterior cerebral arteries, leading to edema in the parieto-occipital areas. Another thing: PRES is a syndrome where there's vasogenic edema in the posterior cerebral artery territory, leading to headache, seizures, and vomiting. The MRI would show hyperintensities in the posterior white matter (parietal, occipital). Posterior Reversible Encephalopathy Syndrome (PRES) is characterized by headache, seizures, visual disturbances, and in severe cases, hypertension. The key is that PRES is associated with hypertension, renal failure, and seizures."
+ },
+ "17237": {
+  "family": "pres",
+  "sources": [
+   "13395",
+   "17038",
+   "18045"
+  ],
+  "picked": [
+   [
+    "The classic features are \"watershed\" changes in the posterior cerebral arteries, leading to edema in the parieto-occipital areas.",
+    "13395"
+   ],
+   [
+    "Another thing: PRES is a syndrome where there's vasogenic edema in the posterior cerebral artery territory, leading to headache, seizures, and vomiting.",
+    "17038"
+   ],
+   [
+    "The MRI would show hyperintensities in the posterior white matter (parietal, occipital).",
+    "17038"
+   ],
+   [
+    "Posterior Reversible Encephalopathy Syndrome (PRES) is characterized by headache, seizures, visual disturbances, and in severe cases, hypertension.",
+    "17038"
+   ],
+   [
+    "The key is that PRES is associated with hypertension, renal failure, and seizures.",
+    "13395"
+   ]
+  ],
+  "same": "The classic features are \"watershed\" changes in the posterior cerebral arteries, leading to edema in the parieto-occipital areas. Another thing: PRES is a syndrome where there's vasogenic edema in the posterior cerebral artery territory, leading to headache, seizures, and vomiting. The MRI would show hyperintensities in the posterior white matter (parietal, occipital). Posterior Reversible Encephalopathy Syndrome (PRES) is characterized by headache, seizures, visual disturbances, and in severe cases, hypertension. The key is that PRES is associated with hypertension, renal failure, and seizures.",
+  "masked": "The classic features are \"watershed\" changes in the posterior cerebral arteries, leading to edema in the parieto-occipital areas. Another thing: this condition is a syndrome where there's vasogenic edema in the posterior cerebral artery territory, leading to headache, seizures, and vomiting. The MRI would show hyperintensities in the posterior white matter (parietal, occipital). This condition is characterized by headache, seizures, visual disturbances, and in severe cases, hypertension. The key is that this condition is associated with hypertension, renal failure, and seizures.",
+  "placebo": "The railway station opened in 1862 and was rebuilt in brick after a fire. Trains to the coast leave from platform three every hour. The waiting room has wooden benches, a clock above the door and a small tea stall. Timetables are printed on yellow boards near the ticket office. During winter the early trains are often delayed by fog. The footbridge was repainted green last year. Porters used to carry luggage on iron trolleys along the platform. The railway station opened.",
+  "other_family": "Leigh's disease is a classic mitochondrial disorder that presents with developmental regression, lactic acidosis, and basal ganglia lesions."
+ },
+ "6816": {
+  "family": "leigh",
+  "sources": [
+   "13090",
+   "9584"
+  ],
+  "picked": [
+   [
+    "Leigh's disease is a classic mitochondrial disorder that presents with developmental regression, lactic acidosis, and basal ganglia lesions.",
+    "13090"
+   ]
+  ],
+  "same": "Leigh's disease is a classic mitochondrial disorder that presents with developmental regression, lactic acidosis, and basal ganglia lesions.",
+  "masked": "This condition is a classic mitochondrial disorder that presents with developmental regression, lactic acidosis, and basal ganglia lesions.",
+  "placebo": "The railway station opened in 1862 and was rebuilt in brick after a fire. Trains to the coast.",
+  "other_family": "Thiamine deficiency can cause Wernicke’s encephalopathy, which is a condition characterized by confusion, ataxia, ophthalmoplegia, and sometimes coma. Hyperemesis leads to thiamine deficiency, which causes Wernicke's encephalopathy, which can present with confusion, and the MRI may show thalamic lesions (the thalami are usually affected in Wernicke's). Wernicke's encephalopathy is a classic thiamine deficiency condition, often related to alcoholism, but it can also be due to other causes like malnutrition. Wernicke's often involves the thalamus, midbrain, and cerebellum. The thalamus and basal ganglia would be hyperintense in Wernicke's."
+ },
+ "14484": {
+  "family": "drug",
+  "sources": [
+   "13907"
+  ],
+  "picked": [
+   [
+    "The dentate nuclei are located in the cerebellum.",
+    "13907"
+   ],
+   [
+    "Isoniazid is known to cause \"encephalopathy\" in susceptible individuals, which can include cognitive issues, ataxia, tremors, and MRI findings of bilateral dentate nucleus hyperintensities.",
+    "13907"
+   ]
+  ],
+  "same": "The dentate nuclei are located in the cerebellum. Isoniazid is known to cause \"encephalopathy\" in susceptible individuals, which can include cognitive issues, ataxia, tremors, and MRI findings of bilateral dentate nucleus hyperintensities.",
+  "masked": "The dentate nuclei are located in the cerebellum. A drug is known to cause \"encephalopathy\" in susceptible individuals, which can include cognitive issues, ataxia, tremors, and MRI findings of bilateral dentate nucleus hyperintensities.",
+  "placebo": "The railway station opened in 1862 and was rebuilt in brick after a fire. Trains to the coast leave from platform three every hour. The waiting room has wooden benches, a clock.",
+  "other_family": "The classic features are \"watershed\" changes in the posterior cerebral arteries, leading to edema in the parieto-occipital areas. Another thing: PRES is a syndrome where there's vasogenic edema in the posterior cerebral artery territory, leading to headache, seizures, and vomiting. The MRI would show hyperintensities in the posterior white matter (parietal, occipital). Posterior Reversible Encephalopathy Syndrome (PRES) is characterized by headache, seizures, visual disturbances, and in severe cases, hypertension. The key is that PRES is associated with hypertension, renal failure, and seizures."
+ }
+}
