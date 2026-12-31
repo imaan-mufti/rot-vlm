@@ -1,4 +1,4 @@
-# 04 · Memory in the prompt instead of the thinking (supervisor task 1, due 5 Jan 2027)
+# 04 · Memory in the prompt instead of the thinking (task 1)
 
 **Question:** in [`02_same_disease_memory_pilot`](../02_same_disease_memory_pilot/) the memory was written inside the
 model's thinking (`<think>`), and many runs with added text looped to the token limit. Does the looping stop when the same
