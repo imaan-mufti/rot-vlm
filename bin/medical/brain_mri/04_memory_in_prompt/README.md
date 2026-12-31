@@ -24,6 +24,8 @@ memory is put in the normal prompt, and does the benefit stay?
 **Checks done (31 Dec):** the 3 patients are still public. Of the 11 past patients behind the memories, 5 are withdrawn
 (4664, 8656, 9584, 11799, 12309); only the Wernicke memory uses their text. The text is kept the same for this repeat.
 
+**Files:** [`results/medical/brain_mri/04_memory_in_prompt/`](../../../../results/medical/brain_mri/04_memory_in_prompt/) (all 36 runs with thinking, and a summary CSV).
+
 **Result (31 Dec):** **looping stopped: 0 of 36 runs hit the token limit** (12 of 36 with the memory inside the thinking).
 Patients loaded from the old release, so the images match experiment 02.
 
