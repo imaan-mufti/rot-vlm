@@ -24,4 +24,26 @@ memory is put in the normal prompt, and does the benefit stay?
 **Checks done (31 Dec):** the 3 patients are still public. Of the 11 past patients behind the memories, 5 are withdrawn
 (4664, 8656, 9584, 11799, 12309); only the Wernicke memory uses their text. The text is kept the same for this repeat.
 
-**Result:** to be added.
+**Result (31 Dec):** **looping stopped: 0 of 36 runs hit the token limit** (12 of 36 with the memory inside the thinking).
+Patients loaded from the old release, so the images match experiment 02.
+
+| Condition (3 patients, 9 runs) | Inside the thinking (02) | In the prompt (04) |
+|---|---|---|
+| none | 5/9 right, 2,282 tok, 0 limit | (same runs) |
+| same | 6/9, 3,013 tok, 3 limit | **9/9, 1,030 tok, 0 limit** |
+| masked | 8/9, 1,739 tok, 1 limit | **9/9, 945 tok, 0 limit** |
+| other_family | 1/9, 3,685 tok, 3 limit | 3/9, 1,778 tok, 0 limit |
+| placebo | 2/9, 8,192 tok, 5 limit | 7/9, 2,222 tok, 0 limit |
+
+(median generated tokens)
+
+| Patient | none | same | masked | other_family | placebo |
+|---|---|---|---|---|---|
+| 17237 PRES | 0/3 | 3/3 | 3/3 | 3/3 | 2/3 |
+| 19318 Wernicke | 3/3 | 3/3 | 3/3 | 0/3 | 2/3 |
+| 14484 metronidazole | 2/3 | 3/3 | 3/3 | 0/3 | 3/3 |
+
+- Same-disease memory, with or without names, was right in all 9 runs with about half the thinking tokens of no memory.
+- Wrong-disease memory made 19318 and 14484 wrong in every run (always the same wrong letter).
+- For 17237 every condition improved, even other_family and placebo, so there the gain may come from any added text.
+- With 3 patients this shows the looping stopped; it cannot prove that memory helps.

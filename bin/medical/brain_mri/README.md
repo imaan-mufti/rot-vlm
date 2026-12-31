@@ -9,7 +9,7 @@ a README (question, method, result). Result files are in
 | 01 | [`01_finding_patients`](01_finding_patients/) | Find brain MRI patients the model gets wrong, with same-disease patients it gets right | 37 toxic/metabolic patients: 20 sources, 13 targets |
 | 02 | [`02_same_disease_memory_pilot`](02_same_disease_memory_pilot/) | Does the model's own correct thinking about the same disease help a new patient? (memory inside the thinking) | 5/12 → 8/12 (also with names hidden); placebo 2/12, other disease 1/12. 19 of 48 runs with added text looped. 4 patients |
 | 03 | [`03_does_thinking_help`](03_does_thinking_help/) | Does thinking help on brain scans? (Atique's test 013, on brain) | 105 cases: letter 47%, short 44%, thinking 48%. Not shown |
-| 04 | [`04_memory_in_prompt`](04_memory_in_prompt/) | Does the looping stop when the memory goes in the prompt? (supervisor task 1) | Running, due 5 Jan |
+| 04 | [`04_memory_in_prompt`](04_memory_in_prompt/) | Does the looping stop when the memory goes in the prompt? (supervisor task 1) | **Yes: 0/36 token-limit runs** (was 12/36). Same 9/9, masked 9/9 vs none 5/9; 3 patients |
 | 05 | [`05_8b_model_check`](05_8b_model_check/) | Is the 8B model good enough (≥ 17 of 50) for the main test? (supervisor task 2) | Running, due 5 Jan |
 
 **Dataset:** 01–02 used the old MedThinkVQA release. From 03 on: MedThinkVQA-FullView, **December 2026 release**
