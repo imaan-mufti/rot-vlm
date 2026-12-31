@@ -31,7 +31,8 @@ Main fields: `cond`, `seed`, `target` or `img`, `memory`, `memory_tokens` (added
 | `08_where_thinking_goes/` | `token_share.json` |
 | `brain_mri/02_same_disease_memory_pilot/` | `memory_pilot_qwen4b.jsonl` (60 runs, with memory text and full thinking), `pilot_memories.json`, `summary.csv` |
 | `brain_mri/03_does_thinking_help/` | `answers_summary.csv` (105 brain MRI cases: letter, short, thinking answers and tokens) |
-| `brain_mri/04_memory_in_prompt/`, `brain_mri/05_8b_model_check/` | filled in when the runs finish |
+| `brain_mri/04_memory_in_prompt/` | `memory_prompt_qwen4b.jsonl` (36 runs, memory in the prompt, with full thinking), `summary.csv` |
+| `brain_mri/05_8b_model_check/` | filled in when the run finishes |
 
 Run records hold `thinking`, `answer`, `pred`, `right`, token counts and (from experiment 12) the inserted `memory` and
 `waits`. No images are stored.

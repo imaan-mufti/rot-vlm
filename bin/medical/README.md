@@ -31,7 +31,7 @@ question, the method, the result and where the result files are. Result files ar
 | | [`01_finding_patients`](brain_mri/01_finding_patients/) | Find brain-MRI targets and same-disease sources | 37 toxic/metabolic patients: 20 sources, 13 targets |
 | | [`02_same_disease_memory_pilot`](brain_mri/02_same_disease_memory_pilot/) | Does same-disease own thinking help new patients? | 5/12 → 8/12 (also masked); placebo 2/12, other disease 1/12. Upper bound, 4 patients |
 | | [`03_does_thinking_help`](brain_mri/03_does_thinking_help/) | Does thinking help on brain scans? | 105 cases: letter 47%, short 44%, thinking 48%. Not shown |
-| | [`04_memory_in_prompt`](brain_mri/04_memory_in_prompt/) | Does looping stop with memory in the prompt? | Running (due 5 Jan) |
+| | [`04_memory_in_prompt`](brain_mri/04_memory_in_prompt/) | Does looping stop with memory in the prompt? | Yes: 0/36 token-limit runs (was 12/36) |
 | | [`05_8b_model_check`](brain_mri/05_8b_model_check/) | Is 8B good enough (≥ 17/50)? | Running (due 5 Jan) |
 
 ## What we know so far
