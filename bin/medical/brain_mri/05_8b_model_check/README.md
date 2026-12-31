@@ -21,4 +21,19 @@ of the same plan as task 04.
 
 **Done (31 Dec):** 50 patients picked, 5 per area, all still public. List on Drive: `rot_med/model_choice/cases_50_mixed.json`.
 
-**Result:** to be added.
+**Result (31 Dec):** **31 of 50 right (62%), well above the target of 17.** 95% interval about 48–74% (one seed, 50 patients).
+Median 972 generated tokens, 2,831 prompt tokens, 54 s per question on an A100; 0 runs hit the token limit.
+
+| Body area | Right | Body area | Right |
+|---|---|---|---|
+| heart/vessels | 5/5 | brain/head | 3/5 |
+| bone/joint | 4/5 | chest/lung | 3/5 |
+| breast | 4/5 | abdomen | 2/5 |
+| spine | 4/5 | neck | 2/5 |
+| | | pelvis/genital | 2/5 |
+| | | other | 2/5 |
+
+Per-area numbers are 5 patients each and only descriptive. The score is higher than 8B on Atique's 40 lung patients
+(37.5%); possible reasons to check: different patients and body areas, a different prompt, one seed, and that public
+radiology cases may have been seen in the model's training. The planned no-image runs in the main test would show how
+much comes from the text alone.
