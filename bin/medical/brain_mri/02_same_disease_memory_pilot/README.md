@@ -1,4 +1,4 @@
-# 12 · Same-disease memory pilot (24–25 Dec 2026)
+# 02 · Same-disease memory pilot (24–25 Dec 2026)
 
 **Question:** does the model's own correct thinking from **other patients with the same disease** help a new patient it
 gets wrong, and does it shorten the thinking?
@@ -61,7 +61,13 @@ without memory here); masking is partial ("thiamine deficiency", "mitochondrial 
 | `med28_memory_pilot.py` | the 60 runs (resumes after a disconnect) |
 | `med28b_export_bundle.py` | pack runs, memories and scans into one file for the trace page |
 
-Results: [`results/medical/12_same_disease_memory_pilot/`](../../../results/medical/12_same_disease_memory_pilot/):
+Results: [`results/medical/brain_mri/02_same_disease_memory_pilot/`](../../../../results/medical/brain_mri/02_same_disease_memory_pilot/):
 `summary.csv`, `pilot_memories.json`, `memory_pilot_qwen4b.jsonl` (every run with its memory and full thinking). Scans
 are not stored here. Write-up: claude.ai doc "Same-disease memory pilot"; trace viewer: "Same-disease memory traces"
 (both private).
+
+**Update, 31 Dec 2026 (December 2026 release of FullView).** Patient 6816 (Leigh) has been withdrawn, so it is left out of
+the repeat in [`04_memory_in_prompt`](../04_memory_in_prompt/) and not replaced. Of the 11 past patients the memories were
+built from, 5 are withdrawn: 4664, 8656, 9584, 11799, 12309. Only the Wernicke memory (19318) uses their text (4 of its
+5 sentences, from 11799 and 12309). The memory text is kept the same for the repeat, so the comparison is fair; withdrawn
+cases will not go into the final memory bank. The runs above used the old release.
