@@ -27,8 +27,12 @@ question, the method, the result and where the result files are. Result files ar
 | 08 | [`08_where_thinking_goes`](08_where_thinking_goes/) | Which parts of thinking take the tokens? | Image 29%, loops 21%, textbook rules 17% |
 | 09 | [`09_cross_patient_procedure`](09_cross_patient_procedure/) | Does a reusable procedure help new patients? | No: 1/14 fixed, longer thinking; facts from another patient hurt |
 | 10 | [`10_medxpertqa_screen`](10_medxpertqa_screen/) | Is MedXpertQA MM a better dataset? | No: 4B and 8B both 1/10. Dropped |
-| 11 | [`11_brain_mri_screen`](11_brain_mri_screen/) | Find brain-MRI targets and same-disease sources | 37 toxic/metabolic patients: 20 sources, 13 targets |
-| 12 | [`12_same_disease_memory_pilot`](12_same_disease_memory_pilot/) | Does same-disease own thinking help new patients? | 5/12 → 8/12 (also masked); placebo 2/12, other disease 1/12. Upper bound, 4 patients |
+| — | [`brain_mri/`](brain_mri/) | **All brain MRI tasks (from 22 Dec), one folder each:** | see its README |
+| | [`01_finding_patients`](brain_mri/01_finding_patients/) | Find brain-MRI targets and same-disease sources | 37 toxic/metabolic patients: 20 sources, 13 targets |
+| | [`02_same_disease_memory_pilot`](brain_mri/02_same_disease_memory_pilot/) | Does same-disease own thinking help new patients? | 5/12 → 8/12 (also masked); placebo 2/12, other disease 1/12. Upper bound, 4 patients |
+| | [`03_does_thinking_help`](brain_mri/03_does_thinking_help/) | Does thinking help on brain scans? | 105 cases: letter 47%, short 44%, thinking 48%. Not shown |
+| | [`04_memory_in_prompt`](brain_mri/04_memory_in_prompt/) | Does looping stop with memory in the prompt? | Running (due 5 Jan) |
+| | [`05_8b_model_check`](brain_mri/05_8b_model_check/) | Is 8B good enough (≥ 17/50)? | Running (due 5 Jan) |
 
 ## What we know so far
 

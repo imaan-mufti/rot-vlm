@@ -1,4 +1,4 @@
-# 11 · Brain MRI screen and the toxic/metabolic cluster
+# 01 · Brain MRI screen and the toxic/metabolic cluster
 
 **Question:** narrow the domain to one modality and region (brain MRI) and find patients where the model is wrong and
 thinks long, plus same-disease patients it gets right.

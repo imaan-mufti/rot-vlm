@@ -58,7 +58,7 @@ lib/            shared utilities
 bin/            experiment code
   00_setup.py … 21_show_inserted_text.py   Thesis I (physics images), numbered in the order they were run
   archive/        earlier Thesis I exploration, not used for any reported number
-  medical/        Thesis II (radiology): one folder per experiment, 01_vqarad_screen … 12_same_disease_memory_pilot,
+  medical/        Thesis II (radiology): one folder per experiment, 01_vqarad_screen … 10_medxpertqa_screen, then brain_mri/ (all brain MRI tasks),
                   each with its Colab/Kaggle cells and a README (question, method, result, files)
 results/        run logs (JSONL/CSV); results/medical/ mirrors the folders of bin/medical/
 docs/           Thesis I document (PDF) and its LaTeX source; EXPERIMENTS.md maps scripts to results
