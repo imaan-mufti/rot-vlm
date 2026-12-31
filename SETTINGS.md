@@ -24,13 +24,6 @@ Strict parser:
 re.findall(r"final answer\s*[:：]?\s*\**\s*[<\(\[]?\s*([A-E])\s*[\)\]>]?\s*(?:[.\s*]|$)", text, flags=re.I)
 ```
 
-## To agree with Atique before joint experiments
-
-His lung tests (`atique-ahmad-01/PatternDistill`, 004–015) differ in prompt wording (benchmark wording + numbered steps,
-"Answer: <letter>"), image selection (usable scans only), image labels (none), thinking cap (2,000 off / 6,000 or 8,192
-on), seeds (1, 2, 3), precision (8B in 4-bit) and memory placement (prompt). Only temperature and top-p match. Before
-results go in one table: one shared script for prompt, generation and parsing; one settings version here; and a sanity
-run of the same 5 patients without memory on both setups.
 
 ## Thesis I (physics images)
 
