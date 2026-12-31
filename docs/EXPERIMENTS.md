@@ -28,3 +28,8 @@ Seeds are fixed; cap 12,288 generated tokens; a run counts as correct only if it
 
 `bin/archive/` holds earlier exploration (four-wire and gas images, first versions of later scripts). It is kept for
 completeness and is not used for any reported number.
+
+## Medical experiments (Thesis II)
+
+The medical experiments are listed, with their question, result and files, in
+[`bin/medical/README.md`](../bin/medical/README.md). Run settings: [`SETTINGS.md`](../SETTINGS.md).

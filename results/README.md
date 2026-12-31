@@ -1,5 +1,7 @@
 # Results
 
+## Thesis I (physics images)
+
 Run logs are written by the scripts in `bin/` to `rot_onebyone/` (and copied to Google Drive). Copy them here to
 version them with the code. One JSON object per line, per run.
 
@@ -12,3 +14,22 @@ version them with the code. One JSON object per line, per run.
 
 Main fields: `cond`, `seed`, `target` or `img`, `memory`, `memory_tokens` (added input), `total_tokens` (generated),
 `finished`, `answer`, `thinking`, `correct` (strict parser, finished runs only).
+
+## Medical experiments
+
+`medical/` holds the run files of the medical experiments, in folders named like the code folders in
+[`bin/medical/`](../bin/medical/). Experiments 01, 02, 09, 10 and 11 kept their results on Google Drive
+(`MyDrive/rot_med/`); their READMEs give the exact paths.
+
+| Folder | Files |
+|---|---|
+| `03_medthinkvqa_screen/` | `screen_medthink_4b.jsonl`, `summary_screening_medthink.csv` |
+| `04_warmup_wording/` | `checklist_4b.jsonl` |
+| `05_medgemma/` | `checklist_medgemma2.jsonl`, `diagnosis_medgemma2.jsonl` |
+| `06_pancreas_memory/` | `warmups_qwen4b.jsonl`, `memory_test_qwen4b.jsonl`, `gold_traces.txt`, `summary_pancreas.csv` |
+| `07_kidney_memory/` | `warmups_qwen4b.jsonl`, `baseline_qwen4b.jsonl`, `memory_test_qwen4b.jsonl`, `summary_kidney.csv` |
+| `08_where_thinking_goes/` | `token_share.json` |
+| `12_same_disease_memory_pilot/` | `memory_pilot_qwen4b.jsonl` (60 runs, with memory text and full thinking), `pilot_memories.json`, `summary.csv` |
+
+Run records hold `thinking`, `answer`, `pred`, `right`, token counts and (from experiment 12) the inserted `memory` and
+`waits`. No images are stored.
